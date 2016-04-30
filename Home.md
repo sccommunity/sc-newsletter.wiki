@@ -16,4 +16,4 @@ Welcome to the Software Craftsmanship Newsletter Wiki, a collection of resources
 + [Conferences](Conferences)
 + [Blogs](Blogs)
 
-## Essential Books
+### Essential Books
