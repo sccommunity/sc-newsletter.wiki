@@ -9,7 +9,6 @@ Welcome to the Software Craftsmanship Newsletter Wiki, a collection of resources
 # Table of Contents
 
 + [The Software Craftsmanship Community](#the-software-craftsmanship-community)
-+ [Essential Books](Books)
 
 ### The Software Craftsmanship Community
 
