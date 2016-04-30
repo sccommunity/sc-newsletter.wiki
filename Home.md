@@ -13,6 +13,8 @@ Welcome to the Software Craftsmanship Newsletter Wiki, a collection of resources
 
 ### The Software Craftsmanship Community
 
++ Where the global movement hangout online:
+  - On Slack: [here](https://forum.golangbridge.org/) to register, [here](https://softwarecraftsmanship.slack.com/) if already registered
 + [Conferences](Conferences)
 + [Blogs](Blogs)
 
